@@ -37,6 +37,7 @@
 - [Aluminum Extrusion Die Design: Why Tight Tolerances Start Here](shengxinaluminium.com/aluminum-extrusion-die-design-why-tight-tolerances-start-here.md)
 - [Aluminum Extrusion Die Ownership: The Terms That Protect Supply](shengxinaluminium.com/aluminum-extrusion-die-ownership-the-terms-that-protect-supply.md)
 - [Aluminum Extrusion Door Frame Tolerances Matter More Than Alloy](shengxinaluminium.com/aluminum-extrusion-door-frame-tolerances-matter-more-than-alloy.md)
+- [Aluminum Extrusion Equipment: Buy a Press, a Line, or Use a Fabricator?](shengxinaluminium.com/aluminum-extrusion-equipment-buy-a-press-a-line-or-use-a-fabricator.md)
 - [Aluminum Extrusion HS Code: Classify the Shape, Not the Sales Name](shengxinaluminium.com/aluminum-extrusion-hs-code-classify-the-shape-not-the-sales-name.md)
 - [Aluminum Extrusion Joints: Why Connections Control Frame Strength](shengxinaluminium.com/aluminum-extrusion-joints-why-connections-control-frame-strength.md)
 - [Aluminum Extrusion Landed Cost: Why the Lowest Quote Can Be the Most Expensive](shengxinaluminium.com/aluminum-extrusion-landed-cost-why-the-lowest-quote-can-be-the-most-expensive.md)
