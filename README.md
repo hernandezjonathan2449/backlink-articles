@@ -23,6 +23,7 @@
 - [Aluminum Alloy Selection: Why the Lowest Quote Can Cost More](shengxinaluminium.com/aluminum-alloy-selection-why-the-lowest-quote-can-cost-more.md)
 - [Aluminum Channel Selection: Why Alloy and Temper Matter More Than Shape](shengxinaluminium.com/aluminum-channel-selection-why-alloy-and-temper-matter-more-than-shape.md)
 - [Aluminum Cutting Feed Rate: The Key to Clean Extrusion Cuts](shengxinaluminium.com/aluminum-cutting-feed-rate-the-key-to-clean-extrusion-cuts.md)
+- [Aluminum Enclosure Thermal Design: Why Fins Alone Fail](shengxinaluminium.com/aluminum-enclosure-thermal-design-why-fins-alone-fail.md)
 - [Aluminum Extrusion Alloy Selection: Finish, Cost, and Delivery](shengxinaluminium.com/aluminum-extrusion-alloy-selection-finish-cost-and-delivery.md)
 - [Aluminum Extrusion Alloy Selection: Match the Metal to the Job](shengxinaluminium.com/aluminum-extrusion-alloy-selection-match-the-metal-to-the-job.md)
 - [Aluminum Extrusion Alloy Selection: Why the Strongest Grade Isn't Always Best](shengxinaluminium.com/aluminum-extrusion-alloy-selection-why-the-strongest-grade-isn-t-always-best.md)
