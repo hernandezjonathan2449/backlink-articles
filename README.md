@@ -122,6 +122,7 @@
 - [Turnkey Aluminum Extrusion Manufacturing: The Integration Advantage](shengxinaluminium.com/turnkey-aluminum-extrusion-manufacturing-the-integration-advantage.md)
 - [Turnkey Heat Sink Manufacturing: Why Process Integration Matters](shengxinaluminium.com/turnkey-heat-sink-manufacturing-why-process-integration-matters.md)
 - [uPVC Window Trickle Vents: Why Background Ventilation Matters in Airtight Homes](shengxinaluminium.com/upvc-window-trickle-vents-why-background-ventilation-matters-in-airtight-homes.md)
+- [V-Slot Profile Selection: Choose the Rail Before You Cut](shengxinaluminium.com/v-slot-profile-selection-choose-the-rail-before-you-cut.md)
 - [V-Slot vs T-Slot CNC Router Frames: Why Hybrid Layouts Work Best](shengxinaluminium.com/v-slot-vs-t-slot-cnc-router-frames-why-hybrid-layouts-work-best.md)
 - [Why 6063 Aluminum Alloy Drives Better LED Showcase Extrusions](shengxinaluminium.com/why-6063-aluminum-alloy-drives-better-led-showcase-extrusions.md)
 - [Why Aluminum Extrusion Supplier Specialization Matters More Than Factory Size](shengxinaluminium.com/why-aluminum-extrusion-supplier-specialization-matters-more-than-factory-size.md)
