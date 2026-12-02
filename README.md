@@ -16,6 +16,7 @@
 - [6063 vs 6061 Aluminum Fence Extrusions: Choosing the Alloy That Actually Fits the Job](shengxinaluminium.com/6063-vs-6061-aluminum-fence-extrusions-choosing-the-alloy-that-actually-fits-the-job.md)
 - [AAMA Coating Standards for Aluminum Extrusions: Choose by Exposure](shengxinaluminium.com/aama-coating-standards-for-aluminum-extrusions-choose-by-exposure.md)
 - [Aluminium Window Trickle Vents: How to Specify Them Without Ruining Slim Sightlines](shengxinaluminium.com/aluminium-window-trickle-vents-how-to-specify-them-without-ruining-slim-sightlines.md)
+- [Aluminum Alloy Selection Before the Die: Why Strength Alone Fails](shengxinaluminium.com/aluminum-alloy-selection-before-the-die-why-strength-alone-fails.md)
 - [Aluminum Alloy Selection for Custom Extrusion Parts](shengxinaluminium.com/aluminum-alloy-selection-for-custom-extrusion-parts.md)
 - [Aluminum Alloy Selection in Bulk Extrusion: The Decision That Controls Cost and Performance](shengxinaluminium.com/aluminum-alloy-selection-in-bulk-extrusion-the-decision-that-controls-cost-and-performance.md)
 - [Aluminum Alloy Selection Is the First Surface-Finish Decision](shengxinaluminium.com/aluminum-alloy-selection-is-the-first-surface-finish-decision.md)
