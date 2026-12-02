@@ -38,6 +38,7 @@
 - [Aluminum Extrusion Cutting: Control Chip Load for Burr-Free Ends](shengxinaluminium.com/aluminum-extrusion-cutting-control-chip-load-for-burr-free-ends.md)
 - [Aluminum Extrusion Design: Balance Metal Flow Before Weight](shengxinaluminium.com/aluminum-extrusion-design-balance-metal-flow-before-weight.md)
 - [Aluminum Extrusion Design: When to Extrude Instead of Machine](shengxinaluminium.com/aluminum-extrusion-design-when-to-extrude-instead-of-machine.md)
+- [Aluminum Extrusion Die Cost: Design Rules That Cut Tooling](shengxinaluminium.com/aluminum-extrusion-die-cost-design-rules-that-cut-tooling.md)
 - [Aluminum Extrusion Die Design: Why Balanced Metal Flow Controls Profile Quality](shengxinaluminium.com/aluminum-extrusion-die-design-why-balanced-metal-flow-controls-profile-quality.md)
 - [Aluminum Extrusion Die Design: Why Tight Tolerances Start Here](shengxinaluminium.com/aluminum-extrusion-die-design-why-tight-tolerances-start-here.md)
 - [Aluminum Extrusion Die Ownership: The Terms That Protect Supply](shengxinaluminium.com/aluminum-extrusion-die-ownership-the-terms-that-protect-supply.md)
