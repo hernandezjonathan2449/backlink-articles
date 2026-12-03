@@ -58,6 +58,7 @@
 - [Aluminum Extrusion Supplier Evaluation: Total Cost of Ownership vs. Price Per Kg](shengxinaluminium.com/aluminum-extrusion-supplier-evaluation-total-cost-of-ownership-vs-price-per-kg.md)
 - [Aluminum Extrusion Vendors: Why Handoff Control Matters](shengxinaluminium.com/aluminum-extrusion-vendors-why-handoff-control-matters.md)
 - [Aluminum Extrusion Wall Thickness: The Design Rule That Protects Dies](shengxinaluminium.com/aluminum-extrusion-wall-thickness-the-design-rule-that-protects-dies.md)
+- [Aluminum Frame Deflection: Why Sag Sets the Real Load Limit](shengxinaluminium.com/aluminum-frame-deflection-why-sag-sets-the-real-load-limit.md)
 - [Aluminum Garage Door Frames: Why Alignment Matters More Than Alloy](shengxinaluminium.com/aluminum-garage-door-frames-why-alignment-matters-more-than-alloy.md)
 - [Aluminum Mirror Installation: Why Tolerances Decide the Result](shengxinaluminium.com/aluminum-mirror-installation-why-tolerances-decide-the-result.md)
 - [Aluminum Panel Framing: Choose Profiles by Load Path](shengxinaluminium.com/aluminum-panel-framing-choose-profiles-by-load-path.md)
