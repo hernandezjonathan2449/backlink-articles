@@ -100,6 +100,7 @@
 - [Minimum Wall Thickness: Design for Production, Not Possibility](shengxinaluminium.com/minimum-wall-thickness-design-for-production-not-possibility.md)
 - [Modular Aluminum Framing: Design for the Next Change](shengxinaluminium.com/modular-aluminum-framing-design-for-the-next-change.md)
 - [Polycarbonate Thermal Cracking: Why Aluminum Extrusions Need Movement](shengxinaluminium.com/polycarbonate-thermal-cracking-why-aluminum-extrusions-need-movement.md)
+- [Pool Gate Safety: Why Hinge Alignment Matters](shengxinaluminium.com/pool-gate-safety-why-hinge-alignment-matters.md)
 - [Powder Coating Specification for Aluminum Extrusions: Define the Whole System](shengxinaluminium.com/powder-coating-specification-for-aluminum-extrusions-define-the-whole-system.md)
 - [Rounded Corner Aluminum Angles: The Reliability Advantage](shengxinaluminium.com/rounded-corner-aluminum-angles-the-reliability-advantage.md)
 - [Short Run Aluminum Extrusion: Control Tooling Costs First](shengxinaluminium.com/short-run-aluminum-extrusion-control-tooling-costs-first.md)
