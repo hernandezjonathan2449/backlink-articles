@@ -87,6 +87,7 @@
 - [Custom Aluminum Extrusion: Why the First Sketch Controls Cost and Quality](shengxinaluminium.com/custom-aluminum-extrusion-why-the-first-sketch-controls-cost-and-quality.md)
 - [Die-Friendly Aluminum Extrusion Design That Cuts Tooling Costs](shengxinaluminium.com/die-friendly-aluminum-extrusion-design-that-cuts-tooling-costs.md)
 - [Do All Windows Have Trickle Vents? Why Airtight Frames Changed the Answer](shengxinaluminium.com/do-all-windows-have-trickle-vents-why-airtight-frames-changed-the-answer.md)
+- [Double Picket Pool Fence: Why Measurements Beat the Label](shengxinaluminium.com/double-picket-pool-fence-why-measurements-beat-the-label.md)
 - [Extrusion Die Costs: What Really Drives a Custom Aluminum Quote](shengxinaluminium.com/extrusion-die-costs-what-really-drives-a-custom-aluminum-quote.md)
 - [Facade Extrusion Design: How Custom Aluminum Profiles Control Curtain Wall Performance](shengxinaluminium.com/facade-extrusion-design-how-custom-aluminum-profiles-control-curtain-wall-performance.md)
 - [Glass Wall Framing: Let Installation Drive the Aluminum Extrusion Spec](shengxinaluminium.com/glass-wall-framing-let-installation-drive-the-aluminum-extrusion-spec.md)
