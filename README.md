@@ -22,6 +22,7 @@
 - [Aluminum Alloy Selection Is the First Surface-Finish Decision](shengxinaluminium.com/aluminum-alloy-selection-is-the-first-surface-finish-decision.md)
 - [Aluminum Alloy Selection: Choose for the Finished Part, Not Peak Strength](shengxinaluminium.com/aluminum-alloy-selection-choose-for-the-finished-part-not-peak-strength.md)
 - [Aluminum Alloy Selection: Why the Lowest Quote Can Cost More](shengxinaluminium.com/aluminum-alloy-selection-why-the-lowest-quote-can-cost-more.md)
+- [Aluminum Channel Dimensions: Size the Clear Opening First](shengxinaluminium.com/aluminum-channel-dimensions-size-the-clear-opening-first.md)
 - [Aluminum Channel Selection: Why Alloy and Temper Matter More Than Shape](shengxinaluminium.com/aluminum-channel-selection-why-alloy-and-temper-matter-more-than-shape.md)
 - [Aluminum Cutting Feed Rate: The Key to Clean Extrusion Cuts](shengxinaluminium.com/aluminum-cutting-feed-rate-the-key-to-clean-extrusion-cuts.md)
 - [Aluminum Double Gate Sag: Fix the Load Path, Not Just the Leaf](shengxinaluminium.com/aluminum-double-gate-sag-fix-the-load-path-not-just-the-leaf.md)
