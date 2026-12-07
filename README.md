@@ -105,6 +105,7 @@
 - [Polycarbonate Thermal Cracking: Why Aluminum Extrusions Need Movement](shengxinaluminium.com/polycarbonate-thermal-cracking-why-aluminum-extrusions-need-movement.md)
 - [Pool Gate Safety: Why Hinge Alignment Matters](shengxinaluminium.com/pool-gate-safety-why-hinge-alignment-matters.md)
 - [Powder Coating Specification for Aluminum Extrusions: Define the Whole System](shengxinaluminium.com/powder-coating-specification-for-aluminum-extrusions-define-the-whole-system.md)
+- [Puppy Picket Fence Gaps: Why Lower Spacing Alone Fails](shengxinaluminium.com/puppy-picket-fence-gaps-why-lower-spacing-alone-fails.md)
 - [Rounded Corner Aluminum Angles: The Reliability Advantage](shengxinaluminium.com/rounded-corner-aluminum-angles-the-reliability-advantage.md)
 - [Short Run Aluminum Extrusion: Control Tooling Costs First](shengxinaluminium.com/short-run-aluminum-extrusion-control-tooling-costs-first.md)
 - [Signage Extrusion Design: Why Profile Stiffness Comes First](shengxinaluminium.com/signage-extrusion-design-why-profile-stiffness-comes-first.md)
