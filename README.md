@@ -61,6 +61,7 @@
 - [Aluminum Extrusion Vendors: Why Handoff Control Matters](shengxinaluminium.com/aluminum-extrusion-vendors-why-handoff-control-matters.md)
 - [Aluminum Extrusion Wall Thickness: The Design Rule That Protects Dies](shengxinaluminium.com/aluminum-extrusion-wall-thickness-the-design-rule-that-protects-dies.md)
 - [Aluminum Fence Layout: Why the Last Panel Starts at the First Post](shengxinaluminium.com/aluminum-fence-layout-why-the-last-panel-starts-at-the-first-post.md)
+- [Aluminum Fence Price Per Foot: Compare Quotes by Scope](shengxinaluminium.com/aluminum-fence-price-per-foot-compare-quotes-by-scope.md)
 - [Aluminum Frame Deflection: Why Sag Sets the Real Load Limit](shengxinaluminium.com/aluminum-frame-deflection-why-sag-sets-the-real-load-limit.md)
 - [Aluminum Garage Door Frames: Why Alignment Matters More Than Alloy](shengxinaluminium.com/aluminum-garage-door-frames-why-alignment-matters-more-than-alloy.md)
 - [Aluminum Mirror Installation: Why Tolerances Decide the Result](shengxinaluminium.com/aluminum-mirror-installation-why-tolerances-decide-the-result.md)
