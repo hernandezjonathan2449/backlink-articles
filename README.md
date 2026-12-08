@@ -9,6 +9,7 @@
 - [6005A Aluminum Extrusions: Why Balanced Strength Wins in Construction Design](shengxinaluminium.com/6005a-aluminum-extrusions-why-balanced-strength-wins-in-construction-design.md)
 - [6061 Extrusion Design: Lower Cost in Custom Aluminum Profiles](shengxinaluminium.com/6061-extrusion-design-lower-cost-in-custom-aluminum-profiles.md)
 - [6061 T6 vs T6511: Choose for Machining Stability, Not Strength](shengxinaluminium.com/6061-t6-vs-t6511-choose-for-machining-stability-not-strength.md)
+- [6061 Temper Selection: Why T6 Is Not a Complete Specification](shengxinaluminium.com/6061-temper-selection-why-t6-is-not-a-complete-specification.md)
 - [6061 vs 6063 Aluminum Right Angle Extrusion: Choosing the Right Alloy](shengxinaluminium.com/6061-vs-6063-aluminum-right-angle-extrusion-choosing-the-right-alloy.md)
 - [6063 Aluminum Surface Finish: Why It Beats Stronger Alloys](shengxinaluminium.com/6063-aluminum-surface-finish-why-it-beats-stronger-alloys.md)
 - [6063 Aluminum Temper Selection: When to Choose T5, T6, or T4](shengxinaluminium.com/6063-aluminum-temper-selection-when-to-choose-t5-t6-or-t4.md)
