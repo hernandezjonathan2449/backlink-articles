@@ -90,6 +90,7 @@
 - [Die-Friendly Aluminum Extrusion Design That Cuts Tooling Costs](shengxinaluminium.com/die-friendly-aluminum-extrusion-design-that-cuts-tooling-costs.md)
 - [Do All Windows Have Trickle Vents? Why Airtight Frames Changed the Answer](shengxinaluminium.com/do-all-windows-have-trickle-vents-why-airtight-frames-changed-the-answer.md)
 - [Double Picket Pool Fence: Why Measurements Beat the Label](shengxinaluminium.com/double-picket-pool-fence-why-measurements-beat-the-label.md)
+- [Driveway Gate Cost: Why $1,450 Is Only the Starting Point](shengxinaluminium.com/driveway-gate-cost-why-1-450-is-only-the-starting-point.md)
 - [Driveway Gate Kit Compatibility: Measure, Match, Then Motorize](shengxinaluminium.com/driveway-gate-kit-compatibility-measure-match-then-motorize.md)
 - [Extrusion Die Costs: What Really Drives a Custom Aluminum Quote](shengxinaluminium.com/extrusion-die-costs-what-really-drives-a-custom-aluminum-quote.md)
 - [Facade Extrusion Design: How Custom Aluminum Profiles Control Curtain Wall Performance](shengxinaluminium.com/facade-extrusion-design-how-custom-aluminum-profiles-control-curtain-wall-performance.md)
