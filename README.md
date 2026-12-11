@@ -105,6 +105,7 @@
 - [Facade Extrusion Design: How Custom Aluminum Profiles Control Curtain Wall Performance](shengxinaluminium.com/facade-extrusion-design-how-custom-aluminum-profiles-control-curtain-wall-performance.md)
 - [Glass Wall Framing: Let Installation Drive the Aluminum Extrusion Spec](shengxinaluminium.com/glass-wall-framing-let-installation-drive-the-aluminum-extrusion-spec.md)
 - [Greenhouse Aluminum Extrusions: Why Fit Matters More Than Strength](shengxinaluminium.com/greenhouse-aluminum-extrusions-why-fit-matters-more-than-strength.md)
+- [Heat Sink Fin Spacing: Why More Fins Can Run Hotter](shengxinaluminium.com/heat-sink-fin-spacing-why-more-fins-can-run-hotter.md)
 - [Heat Sink Fin Spacing: Why the Gap Matters More Than Fin Count](shengxinaluminium.com/heat-sink-fin-spacing-why-the-gap-matters-more-than-fin-count.md)
 - [How to Vet an Aluminum Extrusion Supplier by Specs](shengxinaluminium.com/how-to-vet-an-aluminum-extrusion-supplier-by-specs.md)
 - [Integrated Aluminum Extrusion Fabrication: Quality by Design](shengxinaluminium.com/integrated-aluminum-extrusion-fabrication-quality-by-design.md)
