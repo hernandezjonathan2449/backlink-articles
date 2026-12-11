@@ -77,6 +77,7 @@
 - [Aluminum Profile Selection: Design Around the Load Path](shengxinaluminium.com/aluminum-profile-selection-design-around-the-load-path.md)
 - [Aluminum Rectangular Extrusion Sizing: Match Alloy to Geometry](shengxinaluminium.com/aluminum-rectangular-extrusion-sizing-match-alloy-to-geometry.md)
 - [Aluminum Storefront Extrusions: How Profile Design Controls Facade Performance](shengxinaluminium.com/aluminum-storefront-extrusions-how-profile-design-controls-facade-performance.md)
+- [Aluminum Tube Sizes: Why One Number Is Never Enough](shengxinaluminium.com/aluminum-tube-sizes-why-one-number-is-never-enough.md)
 - [Aluminum vs Steel: The Extrusion Geometry Advantage](shengxinaluminium.com/aluminum-vs-steel-the-extrusion-geometry-advantage.md)
 - [Aluminum Window Frame Extrusions: The System Is the Specification](shengxinaluminium.com/aluminum-window-frame-extrusions-the-system-is-the-specification.md)
 - [Aluminum Zee Extrusions: Choosing 6061 vs 6063 for the Right Job](shengxinaluminium.com/aluminum-zee-extrusions-choosing-6061-vs-6063-for-the-right-job.md)
