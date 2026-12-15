@@ -43,6 +43,7 @@
 - [Aluminum Extrusion Cost: Compare Delivered Cost Per Part, Not Per Kg](shengxinaluminium.com/aluminum-extrusion-cost-compare-delivered-cost-per-part-not-per-kg.md)
 - [Aluminum Extrusion Cost: Compare Parts, Not Quotes](shengxinaluminium.com/aluminum-extrusion-cost-compare-parts-not-quotes.md)
 - [Aluminum Extrusion Cost: The Per-Pound Quote Is Not the Price](shengxinaluminium.com/aluminum-extrusion-cost-the-per-pound-quote-is-not-the-price.md)
+- [Aluminum Extrusion Cost: Why Price per Foot Misleads](shengxinaluminium.com/aluminum-extrusion-cost-why-price-per-foot-misleads.md)
 - [Aluminum Extrusion Cost: Why the Finished Part Matters More Than the Quote](shengxinaluminium.com/aluminum-extrusion-cost-why-the-finished-part-matters-more-than-the-quote.md)
 - [Aluminum Extrusion Cutting: Control Chip Load for Burr-Free Ends](shengxinaluminium.com/aluminum-extrusion-cutting-control-chip-load-for-burr-free-ends.md)
 - [Aluminum Extrusion Design: Balance Metal Flow Before Weight](shengxinaluminium.com/aluminum-extrusion-design-balance-metal-flow-before-weight.md)
