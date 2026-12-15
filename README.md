@@ -5,6 +5,7 @@
 <!-- backlink-building:github-repository:start -->
 ### shengxinaluminium.com
 - [2020 Aluminum Extrusion: Why the Modular System Matters](shengxinaluminium.com/2020-aluminum-extrusion-why-the-modular-system-matters.md)
+- [3 Rail Fence: Why the Label Is Not a Product Specification](shengxinaluminium.com/3-rail-fence-why-the-label-is-not-a-product-specification.md)
 - [3030 T-Nut Fit: Match the Nut to the Slot, Not the Label](shengxinaluminium.com/3030-t-nut-fit-match-the-nut-to-the-slot-not-the-label.md)
 - [4040 T-Slot Compatibility: Why 40x40 Is Not a Specification](shengxinaluminium.com/4040-t-slot-compatibility-why-40x40-is-not-a-specification.md)
 - [6005A Aluminum Extrusions: Why Balanced Strength Wins in Construction Design](shengxinaluminium.com/6005a-aluminum-extrusions-why-balanced-strength-wins-in-construction-design.md)
