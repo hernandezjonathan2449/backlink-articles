@@ -78,6 +78,7 @@
 - [Aluminum Panel Framing: Choose Profiles by Load Path](shengxinaluminium.com/aluminum-panel-framing-choose-profiles-by-load-path.md)
 - [Aluminum Post Cap Sizes: Why the Label Is Not the Fit](shengxinaluminium.com/aluminum-post-cap-sizes-why-the-label-is-not-the-fit.md)
 - [Aluminum Profile Bending: Prevent Cracks by Controlling Strain](shengxinaluminium.com/aluminum-profile-bending-prevent-cracks-by-controlling-strain.md)
+- [Aluminum Profile Lifecycle Cost: Why Cheap Profiles Cost More](shengxinaluminium.com/aluminum-profile-lifecycle-cost-why-cheap-profiles-cost-more.md)
 - [Aluminum Profile Selection: Choose by Load Path, Not Shape](shengxinaluminium.com/aluminum-profile-selection-choose-by-load-path-not-shape.md)
 - [Aluminum Profile Selection: Design Around the Load Path](shengxinaluminium.com/aluminum-profile-selection-design-around-the-load-path.md)
 - [Aluminum Rectangular Extrusion Sizing: Match Alloy to Geometry](shengxinaluminium.com/aluminum-rectangular-extrusion-sizing-match-alloy-to-geometry.md)
