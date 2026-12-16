@@ -94,6 +94,7 @@
 - [Black Aluminum Extrusion: Specify the System, Not Just the Finish](shengxinaluminium.com/black-aluminum-extrusion-specify-the-system-not-just-the-finish.md)
 - [Black Anodized Aluminum Durability: Why Some Finishes Fade](shengxinaluminium.com/black-anodized-aluminum-durability-why-some-finishes-fade.md)
 - [Choosing a Custom Aluminum Extrusion Manufacturer by Total Cost](shengxinaluminium.com/choosing-a-custom-aluminum-extrusion-manufacturer-by-total-cost.md)
+- [Commercial Aluminum Fence Specifications: Read the Spec Sheet Before You Buy](shengxinaluminium.com/commercial-aluminum-fence-specifications-read-the-spec-sheet-before-you-buy.md)
 - [Complex Aluminum Extrusion Manufacturer Selection: Capability First](shengxinaluminium.com/complex-aluminum-extrusion-manufacturer-selection-capability-first.md)
 - [Concealed Trickle Vent EA: Why Hidden Vents Succeed or Fail](shengxinaluminium.com/concealed-trickle-vent-ea-why-hidden-vents-succeed-or-fail.md)
 - [Curtain Wall Leak Prevention: Design the Drainage Path First](shengxinaluminium.com/curtain-wall-leak-prevention-design-the-drainage-path-first.md)
