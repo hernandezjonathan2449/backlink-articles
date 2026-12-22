@@ -92,6 +92,7 @@
 - [Anodized Aluminum Fading: Why the Specification Controls Service Life](shengxinaluminium.com/anodized-aluminum-fading-why-the-specification-controls-service-life.md)
 - [Architectural Aluminum Extrusions: Thermal Break Design](shengxinaluminium.com/architectural-aluminum-extrusions-thermal-break-design.md)
 - [Are Trickle Vents a Legal Requirement? The Real Rule Is Background Ventilation](shengxinaluminium.com/are-trickle-vents-a-legal-requirement-the-real-rule-is-background-ventilation.md)
+- [Automatic Driveway Gate Motor Sizing: Why the Gate Comes First](shengxinaluminium.com/automatic-driveway-gate-motor-sizing-why-the-gate-comes-first.md)
 - [Automotive Aluminum Extrusion Supplier Selection: Why Integration Beats Price](shengxinaluminium.com/automotive-aluminum-extrusion-supplier-selection-why-integration-beats-price.md)
 - [Black Aluminum Extrusion: Specify the System, Not Just the Finish](shengxinaluminium.com/black-aluminum-extrusion-specify-the-system-not-just-the-finish.md)
 - [Black Anodized Aluminum Durability: Why Some Finishes Fade](shengxinaluminium.com/black-anodized-aluminum-durability-why-some-finishes-fade.md)
