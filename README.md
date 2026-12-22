@@ -111,6 +111,7 @@
 - [Driveway Swing Gate Clearance: Let Site Geometry Decide](shengxinaluminium.com/driveway-swing-gate-clearance-let-site-geometry-decide.md)
 - [Extrusion Die Costs: What Really Drives a Custom Aluminum Quote](shengxinaluminium.com/extrusion-die-costs-what-really-drives-a-custom-aluminum-quote.md)
 - [Facade Extrusion Design: How Custom Aluminum Profiles Control Curtain Wall Performance](shengxinaluminium.com/facade-extrusion-design-how-custom-aluminum-profiles-control-curtain-wall-performance.md)
+- [Fire-Rated Aluminum Door Frames: Why the Assembly Matters](shengxinaluminium.com/fire-rated-aluminum-door-frames-why-the-assembly-matters.md)
 - [Glass Wall Framing: Let Installation Drive the Aluminum Extrusion Spec](shengxinaluminium.com/glass-wall-framing-let-installation-drive-the-aluminum-extrusion-spec.md)
 - [Greenhouse Aluminum Extrusions: Why Fit Matters More Than Strength](shengxinaluminium.com/greenhouse-aluminum-extrusions-why-fit-matters-more-than-strength.md)
 - [Heat Sink Fin Spacing: Why More Fins Can Run Hotter](shengxinaluminium.com/heat-sink-fin-spacing-why-more-fins-can-run-hotter.md)
