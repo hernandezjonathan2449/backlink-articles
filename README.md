@@ -33,6 +33,7 @@
 - [Aluminum Channel Dimensions: Specify the Inside Width, Not the Label](shengxinaluminium.com/aluminum-channel-dimensions-specify-the-inside-width-not-the-label.md)
 - [Aluminum Channel Selection: Why Alloy and Temper Matter More Than Shape](shengxinaluminium.com/aluminum-channel-selection-why-alloy-and-temper-matter-more-than-shape.md)
 - [Aluminum Cutting Feed Rate: The Key to Clean Extrusion Cuts](shengxinaluminium.com/aluminum-cutting-feed-rate-the-key-to-clean-extrusion-cuts.md)
+- [Aluminum Door Frame Throat Size: Avoid Costly Fit Errors](shengxinaluminium.com/aluminum-door-frame-throat-size-avoid-costly-fit-errors.md)
 - [Aluminum Double Gate Sag: Fix the Load Path, Not Just the Leaf](shengxinaluminium.com/aluminum-double-gate-sag-fix-the-load-path-not-just-the-leaf.md)
 - [Aluminum Enclosure Thermal Design: Why Fins Alone Fail](shengxinaluminium.com/aluminum-enclosure-thermal-design-why-fins-alone-fail.md)
 - [Aluminum Extrusion Alloy Selection: Finish, Cost, and Delivery](shengxinaluminium.com/aluminum-extrusion-alloy-selection-finish-cost-and-delivery.md)
