@@ -125,6 +125,7 @@
 - [Modular Aluminum Framing: Design for the Next Change](shengxinaluminium.com/modular-aluminum-framing-design-for-the-next-change.md)
 - [Polycarbonate Thermal Cracking: Why Aluminum Extrusions Need Movement](shengxinaluminium.com/polycarbonate-thermal-cracking-why-aluminum-extrusions-need-movement.md)
 - [Pool Gate Safety: Why Hinge Alignment Matters](shengxinaluminium.com/pool-gate-safety-why-hinge-alignment-matters.md)
+- [Powder Coating Adhesion on Aluminum Starts Before the Spray Gun](shengxinaluminium.com/powder-coating-adhesion-on-aluminum-starts-before-the-spray-gun.md)
 - [Powder Coating Specification for Aluminum Extrusions: Define the Whole System](shengxinaluminium.com/powder-coating-specification-for-aluminum-extrusions-define-the-whole-system.md)
 - [Puppy Picket Fence Gaps: Why Lower Spacing Alone Fails](shengxinaluminium.com/puppy-picket-fence-gaps-why-lower-spacing-alone-fails.md)
 - [Residential Aluminum Fence Specs: The Numbers That Matter](shengxinaluminium.com/residential-aluminum-fence-specs-the-numbers-that-matter.md)
