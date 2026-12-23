@@ -16,6 +16,7 @@
 - [6061 vs 6063 Aluminum Right Angle Extrusion: Choosing the Right Alloy](shengxinaluminium.com/6061-vs-6063-aluminum-right-angle-extrusion-choosing-the-right-alloy.md)
 - [6061-T6 Aluminum Strength: What Survives Fabrication](shengxinaluminium.com/6061-t6-aluminum-strength-what-survives-fabrication.md)
 - [6061-T6 Temper Selection: Strength Is Only the Starting Point](shengxinaluminium.com/6061-t6-temper-selection-strength-is-only-the-starting-point.md)
+- [6061-T6 Weld Strength: Why the Heat-Affected Zone Is the Weak Link](shengxinaluminium.com/6061-t6-weld-strength-why-the-heat-affected-zone-is-the-weak-link.md)
 - [6061-T6 Welding Strength: Why the Heat-Affected Zone Governs](shengxinaluminium.com/6061-t6-welding-strength-why-the-heat-affected-zone-governs.md)
 - [6063 Aluminum Surface Finish: Why It Beats Stronger Alloys](shengxinaluminium.com/6063-aluminum-surface-finish-why-it-beats-stronger-alloys.md)
 - [6063 Aluminum Temper Selection: When to Choose T5, T6, or T4](shengxinaluminium.com/6063-aluminum-temper-selection-when-to-choose-t5-t6-or-t4.md)
