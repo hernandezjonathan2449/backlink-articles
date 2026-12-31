@@ -120,6 +120,7 @@
 - [Driveway Gate Kit Compatibility: Measure, Match, Then Motorize](shengxinaluminium.com/driveway-gate-kit-compatibility-measure-match-then-motorize.md)
 - [Driveway Gate Measurements: The Clear Opening Comes First](shengxinaluminium.com/driveway-gate-measurements-the-clear-opening-comes-first.md)
 - [Driveway Swing Gate Clearance: Let Site Geometry Decide](shengxinaluminium.com/driveway-swing-gate-clearance-let-site-geometry-decide.md)
+- [Dull Anodized Aluminum Trim: Diagnose the Finish Before Sanding](shengxinaluminium.com/dull-anodized-aluminum-trim-diagnose-the-finish-before-sanding.md)
 - [Extrusion Die Costs: What Really Drives a Custom Aluminum Quote](shengxinaluminium.com/extrusion-die-costs-what-really-drives-a-custom-aluminum-quote.md)
 - [Facade Extrusion Design: How Custom Aluminum Profiles Control Curtain Wall Performance](shengxinaluminium.com/facade-extrusion-design-how-custom-aluminum-profiles-control-curtain-wall-performance.md)
 - [Fire-Rated Aluminum Door Frames: Why the Assembly Matters](shengxinaluminium.com/fire-rated-aluminum-door-frames-why-the-assembly-matters.md)
