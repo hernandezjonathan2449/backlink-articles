@@ -146,6 +146,7 @@
 - [Rounded Corner Aluminum Angles: The Reliability Advantage](shengxinaluminium.com/rounded-corner-aluminum-angles-the-reliability-advantage.md)
 - [Short Run Aluminum Extrusion: Control Tooling Costs First](shengxinaluminium.com/short-run-aluminum-extrusion-control-tooling-costs-first.md)
 - [Signage Extrusion Design: Why Profile Stiffness Comes First](shengxinaluminium.com/signage-extrusion-design-why-profile-stiffness-comes-first.md)
+- [Sliding Aluminum Driveway Gate: Choose the Support Method First](shengxinaluminium.com/sliding-aluminum-driveway-gate-choose-the-support-method-first.md)
 - [Solar Panel Frame Coating: Why Surface Treatment Matters More Than Alloy](shengxinaluminium.com/solar-panel-frame-coating-why-surface-treatment-matters-more-than-alloy.md)
 - [Square Aluminum Extrusion: Design the Load Path First](shengxinaluminium.com/square-aluminum-extrusion-design-the-load-path-first.md)
 - [Standard Aluminum Profiles Plus Machining: The Hidden Middle Path](shengxinaluminium.com/standard-aluminum-profiles-plus-machining-the-hidden-middle-path.md)
